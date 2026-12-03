@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 96" width="452" height="96">
+  <path d="M22,0 H452 V96 H22 A22,22 0 0 1 0,74 V22 A22,22 0 0 1 22,0 Z" fill="#5d1b3b"/>
+  <text x="32" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#e6b3cc">04  /  CONTATO</text>
+  <text x="32" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" font-style="italic" fill="#ffffff">Vamos conversar?</text>
+</svg>
