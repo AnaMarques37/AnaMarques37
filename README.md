@@ -15,8 +15,8 @@
 <img src="./assets/04-projects-header.svg?v=2" width="100%" alt="03 / Projetos em Destaque - O que estou cultivando" />
 
 <p align="center">
-  <a href="https://github.com/AnaMarques37/Biblioteca"><img src="./assets/project-biblioteca.svg?v=3" width="48.5%" alt="Biblioteca" /></a>
-  <a href="https://github.com/AnaMarques37/GreenLife-Market"><img src="./assets/project-greenlife.svg?v=3" width="48.5%" alt="GreenLife-Market" /></a>
+  <a href="https://github.com/AnaMarques37/Biblioteca"><img src="./assets/project-biblioteca.svg?v=4" width="48.5%" alt="Biblioteca" /></a>
+  <a href="https://github.com/AnaMarques37/GreenLife-Market"><img src="./assets/project-greenlife.svg?v=4" width="48.5%" alt="GreenLife-Market" /></a>
 </p>
 
 <p align="center">
