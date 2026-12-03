@@ -17,7 +17,7 @@
   </g>
   <g transform="translate(438, 72)">
     <rect x="0" y="0" width="191" height="92" rx="16" fill="#ffffff" stroke="#eed5e1" stroke-width="1.2"/>
-    <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#26171f">Python & IA</text>
+    <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#26171f">Python &amp; IA</text>
     <text x="18" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b505d">Python · LangGraph</text>
     <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b505d">Streamlit</text>
   </g>
