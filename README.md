@@ -12,17 +12,7 @@
 
 <br/>
 
-<img src="./assets/04-projects-header.svg" width="100%" alt="03 / Projetos em Destaque - O que estou cultivando" />
-
-<p align="center">
-  <a href="https://github.com/AnaMarques37/Biblioteca"><img src="./assets/project-biblioteca.svg" width="48.5%" alt="Biblioteca" /></a>
-  <a href="https://github.com/AnaMarques37/GreenLife-Market"><img src="./assets/project-greenlife.svg" width="48.5%" alt="GreenLife-Market" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/eduarda-ogomes/Dossie"><img src="./assets/project-dossie.svg" width="48.5%" alt="Dossie" /></a>
-  <a href="https://github.com/RedeLilas/Challenge2_QualidadeDeVida"><img src="./assets/project-redelilas.svg" width="48.5%" alt="Challenge2_QualidadeDeVida" /></a>
-</p>
+<p align="center"><img src="./assets/04-projects-header.svg" width="100%" alt="03 / Projetos em Destaque - O que estou cultivando" /><br/><a href="https://github.com/AnaMarques37/Biblioteca"><img src="./assets/project-biblioteca.svg" width="50%" alt="Biblioteca" /></a><a href="https://github.com/AnaMarques37/GreenLife-Market"><img src="./assets/project-greenlife.svg" width="50%" alt="GreenLife-Market" /></a><br/><a href="https://github.com/eduarda-ogomes/Dossie"><img src="./assets/project-dossie.svg" width="50%" alt="Dossie" /></a><a href="https://github.com/RedeLilas/Challenge2_QualidadeDeVida"><img src="./assets/project-redelilas.svg" width="50%" alt="Challenge2_QualidadeDeVida" /></a></p>
 
 <br/>
 
