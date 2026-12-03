@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 335" width="860" height="335">
-  <rect width="860" height="335" fill="#fdf4f8"/>
+  <rect width="860" height="335" rx="16" fill="#fdf4f8"/>
 
   <!-- Section header -->
   <text x="24" y="22" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.5" fill="#9e2a5b">01  /  SOBRE MIM</text>
